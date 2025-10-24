@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Insects Guide</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffa64d;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+      color: #222;
+    }
+
+    header {
+      background-color: #ff8c1a;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      font-size: 2em;
+      font-weight: bold;
+    }
+
+    /* Updated Navigation: Home aligned to the right */
+    nav {
+      background-color: #ff9933;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: flex-end; /* Align Home to the right */
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .search-bar {
+      text-align: center;
+      margin: 20px;
+    }
+
+    .search-bar input {
+      padding: 10px;
+      width: 60%;
+      font-size: 1em;
+      border: none;
+      border-radius: 5px;
+    }
+
+    section {
+      background-color: white;
+      margin: 40px auto;
+      width: 85%;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    section img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+      display: block;
+      margin: 0 auto 15px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #ff6600;
+    }
+
+    .info {
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    .breeds {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .breeds a {
+      display: block;
+      background-color: #ffe0b3;
+      padding: 10px;
+      border-radius: 8px;
+      text-align: center;
+      text-decoration: none;
+      color: #333;
+      transition: 0.3s;
+    }
+
+    .breeds a:hover {
+      background-color: #ff9933;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #ff8c1a;
+      padding: 15px;
+      color: white;
+      margin-top: 40px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Pet Insects</header>
+
+  <!-- Updated single nav with Home aligned to the right -->
+  <nav>
+    <a href="index.html">Home</a>
+  </nav>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search for an insect..." onkeyup="searchSection()" />
+  </div>
+
+  <!-- Ants -->
+  <section id="ants">
+    <h2>Ants</h2>
+    <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZz6jvHI_cuH9genFbSUtGKEt4ukGzy1Bh6WvnlM4M3hbP6OHdPASe3vNommljOsegkGADsBbxvWWHUTY1SSiieJJPnZmlu3aFzuBK-7b6aA" alt="Ant">
+    <div class="info">
+      <p><strong>Likes:</strong> Sugary foods, teamwork, and tunnels.</p>
+      <p><strong>Hates:</strong> Flooding and strong vibrations.</p>
+      <p><strong>Environment:</strong> Ant farms with moist soil or gel setups.</p>
+    </div>
+    <div class="breeds">
+      <a href="https://www.petmd.com/" target="_blank">Harvester Ant</a>
+      <a href="https://www.petmd.com/" target="_blank">Carpenter Ant</a>
+      <a href="https://www.petmd.com/" target="_blank">Weaver Ant</a>
+      <a href="https://www.petmd.com/" target="_blank">Black Garden Ant</a>
+      <a href="https://www.petmd.com/" target="_blank">Leafcutter Ant</a>
+      <a href="https://www.petmd.com/" target="_blank">Fire Ant</a>
+      <a href="https://www.petmd.com/" target="_blank">Pharaoh Ant</a>
+      <a href="https://www.petmd.com/" target="_blank">Bullet Ant</a>
+    </div>
+  </section>
+
+  <!-- Beetles -->
+  <section id="beetles">
+    <h2>Beetles</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Hercules_Beetle_2.jpg/800px-Hercules_Beetle_2.jpg" alt="Beetle">
+    <div class="info">
+      <p><strong>Likes:</strong> Fruit, decaying wood, and darkness.</p>
+      <p><strong>Hates:</strong> Dry environments and cold temperatures.</p>
+      <p><strong>Environment:</strong> Humid terrariums with soil and bark.</p>
+    </div>
+    <div class="breeds">
+      <a href="https://www.petmd.com/" target="_blank">Rhinoceros Beetle</a>
+      <a href="https://www.petmd.com/" target="_blank">Stag Beetle</a>
+      <a href="https://www.petmd.com/" target="_blank">Flower Beetle</a>
+      <a href="https://www.petmd.com/" target="_blank">Jewel Beetle</a>
+      <a href="https://www.petmd.com/" target="_blank">Hercules Beetle</a>
+      <a href="https://www.petmd.com/" target="_blank">Atlas Beetle</a>
+      <a href="https://www.petmd.com/" target="_blank">Goliath Beetle</a>
+      <a href="https://www.petmd.com/" target="_blank">Lucanus Beetle</a>
+    </div>
+  </section>
+
+  <!-- Butterflies -->
+  <section id="butterflies">
+    <h2>Butterflies</h2>
+    <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIDKT9yv9yHDcfSq13_IS9BJDCWTPgIZayRbU86GdSskSgMV1i46ibilPBPN5qfEH4wFWpRsrt97V0U4yYrW2ySGmSgRCP2TLtK8slhLK8XA" alt="Butterfly">
+    <div class="info">
+      <p><strong>Likes:</strong> Flowers, nectar, and sunlight.</p>
+      <p><strong>Hates:</strong> Cold weather and wind.</p>
+      <p><strong>Environment:</strong> Butterfly gardens or enclosed habitats.</p>
+    </div>
+    <div class="breeds">
+      <a href="https://www.petmd.com/" target="_blank">Monarch</a>
+      <a href="https://www.petmd.com/" target="_blank">Swallowtail</a>
+      <a href="https://www.petmd.com/" target="_blank">Painted Lady</a>
+      <a href="https://www.petmd.com/" target="_blank">Blue Morpho</a>
+      <a href="https://www.petmd.com/" target="_blank">Owl Butterfly</a>
+      <a href="https://www.petmd.com/" target="_blank">Glasswing</a>
+      <a href="https://www.petmd.com/" target="_blank">Zebra Longwing</a>
+      <a href="https://www.petmd.com/" target="_blank">Red Admiral</a>
+    </div>
+  </section>
+
+  <!-- Tarantulas -->
+  <section id="tarantulas">
+    <h2>Tarantulas</h2>
+    <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmd8w-aevH68-OGP1ZiDb2EqIYRy7HzONXaEiEsAeQFRuca2Qlyr_TSN1WMohiriizrxE4zOGdNl8c2cvBANe3aXALycOGGytGNWFEk9h6" alt="Tarantula">
+    <div class="info">
+      <p><strong>Likes:</strong> Quiet, dark spaces and
+      <p><strong>Likes:</strong> Quiet, dark spaces and insects like crickets and mealworms.</p>
+      <p><strong>Hates:</strong> Excessive handling and loud environments.</p>
+      <p><strong>Environment:</strong> Dry, warm habitats with hideouts like bark or caves.</p>
+    </div>
+    <div class="breeds">
+      <a href="https://www.petmd.com/" target="_blank">Chilean Rose</a>
+      <a href="https://www.petmd.com/" target="_blank">Mexican Redknee</a>
+      <a href="https://www.petmd.com/" target="_blank">Brazilian Black</a>
+      <a href="https://www.petmd.com/" target="_blank">Goliath Birdeater</a>
+      <a href="https://www.petmd.com/" target="_blank">Pinktoe Tarantula</a>
+      <a href="https://www.petmd.com/" target="_blank">Indian Ornamental</a>
+      <a href="https://www.petmd.com/" target="_blank">Avicularia</a>
+      <a href="https://www.petmd.com/" target="_blank">Aphonopelma</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Pet Insects Guide. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function searchSection() {
+      let input = document.getElementById("searchInput").value.toLowerCase();
+      let sections = document.querySelectorAll("section");
+      sections.forEach(function(section) {
+        let sectionText = section.innerText.toLowerCase();
+        if (sectionText.indexOf(input) > -1) {
+          section.style.display = "";
+        } else {
+          section.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

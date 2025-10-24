@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Amphibians</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: #fff6ec;
+      color: #333;
+    }
+
+    /* === HEADER STYLING === */
+    header {
+      background-color: #ff8c00;
+      color: white;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+
+      display: flex;
+      justify-content: center; /* centers title */
+      align-items: center;
+      position: relative; /* for absolute nav positioning */
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8em;
+      flex: 1;
+      text-align: center;
+    }
+
+    header nav {
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      background-color: rgba(255,255,255,0.2);
+      padding: 6px 14px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    header nav a:hover {
+      background-color: rgba(255,255,255,0.3);
+    }
+
+    /* === SEARCH SECTION === */
+    .search-container {
+      text-align: center;
+      margin: 25px 0;
+    }
+
+    .search-container input {
+      width: 60%;
+      padding: 10px 15px;
+      border: 2px solid #ffb84d;
+      border-radius: 25px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .search-container input:focus {
+      border-color: #ff8c00;
+    }
+
+    .search-container button {
+      padding: 10px 20px;
+      border: none;
+      background-color: #ff8c00;
+      color: white;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-left: 5px;
+      transition: 0.3s;
+    }
+
+    .search-container button:hover {
+      background-color: #e67e00;
+    }
+
+    /* === SECTIONS === */
+    section {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      width: 85%;
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-4px);
+    }
+
+    img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #ff8c00;
+    }
+
+    ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      list-style: none;
+      padding: 0;
+    }
+
+    li a {
+      display: block;
+      background-color: #ff8c00;
+      color: white;
+      padding: 8px;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    li a:hover {
+      background-color: #e67e00;
+    }
+
+    /* === FOOTER === */
+    footer {
+      text-align: center;
+      background-color: #ff8c00;
+      color: white;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Pet Amphibians</h1>
+  <nav>
+    <a href="index.html">Home</a>
+  </nav>
+</header>
+<!-- Frog -->
+<section id="frog">
+  <h2>Frog</h2>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5qu-EZg8CS0M3iFJeczLQJLNk9EHEw1dhR9GEAhhL8CJFlYDv3ZCnh8KSfE1K9fv_Uj2hc42Htrx8TTI3nfrSYxq-t3C1pfRRVw6GXxs1" alt="Frog">
+  <p><strong>Likes:</strong> Moist environments, water, insects.</p>
+  <p><strong>Hates:</strong> Dry conditions, direct sunlight.</p>
+  <p><strong>Environment:</strong> Aquatic or semi-aquatic terrariums with plants.</p>
+  <ul>
+    <li><a href="https://www.petmd.com/amphibian/care/african-dwarf-frog" target="_blank">African Dwarf Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/white-tree-frog" target="_blank">White’s Tree Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/american-green-frog" target="_blank">American Green Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/tomato-frog" target="_blank">Tomato Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/poison-dart-frog" target="_blank">Poison Dart Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/leopard-frog" target="_blank">Leopard Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/bullfrog" target="_blank">Bullfrog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/edible-frog" target="_blank">Edible Frog</a></li>
+  </ul>
+</section>
+
+<!-- Salamander -->
+<section id="salamander">
+  <h2>Salamander</h2>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJrK7CpI_5BExMA9iLD7Va1levTCsN9606SmAHYStqnXSbfvTYGaeSBD86ruibE6e6HblhcSP-tAjHYEVkM9XOyqzYyMN-L1ArhTlPikpe" alt="Salamander">
+  <p><strong>Likes:</strong> Humid soil, cool shaded areas.</p>
+  <p><strong>Hates:</strong> Dry air and strong light.</p>
+  <p><strong>Environment:</strong> Moist terrariums with hiding spots and shallow water.</p>
+  <ul>
+    <li><a href="https://www.petmd.com/amphibian/care/tiger-salamander" target="_blank">Tiger Salamander</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/axolotl" target="_blank">Axolotl</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/marbled-salamander" target="_blank">Marbled Salamander</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/fire-salamander" target="_blank">Fire Salamander</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/spotted-salamander" target="_blank">Spotted Salamander</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/hellbender" target="_blank">Hellbender</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/chinese-salamander" target="_blank">Chinese Salamander</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/eastern-newt" target="_blank">Eastern Newt</a></li>
+  </ul>
+</section>
+
+<!-- Newt -->
+<section id="newt">
+  <h2>Newt</h2>
+  <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2S4CQjZFmTykG9Fnbb8d_bVWs4FW76BXn-bPNBw9MaGcqPbPMNMqjSDMQC7ZW8opQYHMhIeOL6cM89CnSdFBRAWuWbTbqqFBigWZibL96A" alt="Newt">
+  <p><strong>Likes:</strong> Moist soil, small insects, shallow water.</p>
+  <p><strong>Hates:</strong> Heat and dryness.</p>
+  <p><strong>Environment:</strong> Terrariums with shallow water, plants, and hiding areas.</p>
+  <ul>
+    <li><a href="https://www.petmd.com/amphibian/care/eastern-newt" target="_blank">Eastern Newt</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/smooth-newt" target="_blank">Smooth Newt</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/italian-newt" target="_blank">Italian Newt</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/alpine-newt" target="_blank">Alpine Newt</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/eft" target="_blank">Red Eft</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/japanese-newt" target="_blank">Japanese Newt</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/iberian-newt" target="_blank">Iberian Newt</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/rough-skinned-newt" target="_blank">Rough-Skinned Newt</a></li>
+  </ul>
+</section>
+
+<!-- Toad -->
+<section id="toad">
+  <h2>Toad</h2>
+  <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvsHsTMUMLmEZBjdvguDrKNtLeQB2ixQORqUF1GqF72bm3yLwxDY1EfeSUM14sdUq9Nv1KZO6dQL6wOJKPI9V-QcOIp1rUFECp9tQ5TqAB" alt="Toad">
+  <p><strong>Likes:</strong> Moist soil, insects, shaded areas.</p>
+  <p><strong>Hates:</strong> Dry environments and harsh sunlight.</p>
+  <p><strong>Environment:</strong> Terrariums with soil, hiding spots, and shallow water.</p>
+  <ul>
+    <li><a href="https://www.petmd.com/amphibian/care/american-toad" target="_blank">American Toad</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/green-toad" target="_blank">Green Toad</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/cane-toad" target="_blank">Cane Toad</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/eurasian-toad" target="_blank">Eurasian Toad</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/fire-bellied-toad" target="_blank">Fire-Bellied Toad</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/pacific-toad" target="_blank">Pacific Toad</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/himalayan-toad" target="_blank">Himalayan Toad</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/boreal-toad" target="_blank">Boreal Toad</a></li>
+  </ul>
+</section>
+
+<!-- Exotic Amphibians -->
+<section id="hybrid">
+  <h2>Exotic Amphibians</h2>
+  <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/..." alt="Exotic Amphibian">
+  <p><strong>Likes:</strong> Specific humidity, warmth, and insects.</p>
+  <p><strong>Hates:</strong> Stress and improper humidity.</p>
+  <p><strong>Environment:</strong> Specially maintained terrariums for exotic species.</p>
+  <ul>
+    <li><a href="https://www.petmd.com/amphibian/care/axolotl" target="_blank">Axolotl</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/fire-bellied-toad" target="_blank">Fire-Bellied Toad</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/red-eyed-tree-frog" target="_blank">Red-Eyed Tree Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/tomato-frog" target="_blank">Tomato Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/poison-dart-frog" target="_blank">Poison Dart Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/white-tree-frog" target="_blank">White’s Tree Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/green-tree-frog" target="_blank">Green Tree Frog</a></li>
+    <li><a href="https://www.petmd.com/amphibian/care/indonesian-bush-frog" target="_blank">Indonesian Bush Frog</a></li>
+  </ul>
+</section>
+
+<footer>
+  Created by Judedennzlopez © 2025
+</footer>
+
+<script>
+function searchAmphibian() {
+  const input = document.getElementById('searchInput').value.toLowerCase().trim();
+  const sections = document.querySelectorAll('section');
+  let found = false;
+
+  sections.forEach(sec => {
+    if (sec.id.includes(input)) {
+      location.hash = sec.id;
+      found = true;
+    }
+  });
+
+  if (!found && input !== "") {
+    alert("No amphibian found! Try searching 'Frog', 'Salamander', 'Newt', 'Toad', or 'Exotic'.");
+  }
+}
+</script>
+
+</body>
+</html>

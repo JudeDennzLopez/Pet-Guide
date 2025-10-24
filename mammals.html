@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Mammals</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffb84d;
+      margin: 0;
+      scroll-behavior: smooth;
+      color: #333;
+    }
+
+    header {
+      background: #ff8800;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1rem;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .search-bar {
+      text-align: center;
+      margin: 20px;
+    }
+
+    .search-bar input {
+      padding: 10px;
+      width: 50%;
+      border-radius: 25px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    section {
+      background: white;
+      margin: 2rem auto;
+      padding: 2rem;
+      width: 80%;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    section img {
+      width: 100%;
+      max-height: 250px;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+    section h2 {
+      color: #ff6600;
+      text-align: center;
+    }
+
+    .breeds {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .breeds a {
+      background: #ffcc80;
+      color: #000;
+      text-decoration: none;
+      padding: 10px;
+      border-radius: 10px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .breeds a:hover {
+      background: #ff9933;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      background: #ff8800;
+      color: white;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pet Mammals</h1>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <!-- DOG -->
+  <section id="dog">
+    <h2>Dog </h2>
+    <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9pfJM6VKaBv1iIzVD07dDMbLUYyKgChJSe9yaMmivKV6kKr7VH0zKmz5DCtIv-V_3XUrEicErKxTZT7Od4yHZBpafz6TbKnk7WeQXtVl0" alt="Dog">
+    <p><strong>Likes:</strong> Playtime, walks, companionship.</p>
+    <p><strong>Hates:</strong> Being left alone, loud sounds.</p>
+    <p><strong>Environment:</strong> Homes with outdoor space and love.</p>
+    <div class="breeds">
+      <a href="https://www.petmd.com/dog/breeds/labrador-retriever" target="_blank">Labrador Retriever</a>
+      <a href="https://www.petmd.com/dog/breeds/german-shepherd" target="_blank">German Shepherd</a>
+      <a href="https://www.petmd.com/dog/breeds/golden-retriever" target="_blank">Golden Retriever</a>
+      <a href="https://www.petmd.com/dog/breeds/french-bulldog" target="_blank">French Bulldog</a>
+      <a href="https://www.petmd.com/dog/breeds/beagle" target="_blank">Beagle</a>
+      <a href="https://www.petmd.com/dog/breeds/poodle" target="_blank">Poodle</a>
+      <a href="https://www.petmd.com/dog/breeds/dachshund" target="_blank">Dachshund</a>
+      <a href="https://www.petmd.com/dog/breeds/rottweiler" target="_blank">Rottweiler</a>
+    </div>
+  </section>
+
+  <!-- CAT -->
+  <section id="cat">
+    <h2>Cat </h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg" alt="Cat">
+    <p><strong>Likes:</strong> Napping, climbing, gentle petting.</p>
+    <p><strong>Hates:</strong> Water, loud noises, change in routine.</p>
+    <p><strong>Environment:</strong> Quiet spaces with soft bedding and scratching posts.</p>
+    <div class="breeds">
+      <a href="https://www.petmd.com/cat/breeds/siamese" target="_blank">Siamese</a>
+      <a href="https://www.petmd.com/cat/breeds/persian" target="_blank">Persian</a>
+      <a href="https://www.petmd.com/cat/breeds/maine-coon" target="_blank">Maine Coon</a>
+      <a href="https://www.petmd.com/cat/breeds/bengal" target="_blank">Bengal</a>
+      <a href="https://www.petmd.com/cat/breeds/ragdoll" target="_blank">Ragdoll</a>
+      <a href="https://www.petmd.com/cat/breeds/british-shorthair" target="_blank">British Shorthair</a>
+      <a href="https://www.petmd.com/cat/breeds/sphynx" target="_blank">Sphynx</a>
+      <a href="https://www.petmd.com/cat/breeds/scottish-fold" target="_blank">Scottish Fold</a>
+    </div>
+  </section>
+
+  <!-- RABBIT -->
+  <section id="rabbit">
+    <h2>Rabbit</h2>
+    <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2WG4SvE6jPZrEAqoamUFgDTk0jCDe3nDALu0ZiJ89Cj0XLbWZ3vChzyC5TjV1fcLWRKMrV0ITPKkUeuZgVSs7sDs3I96_L97hnZ7Zdweb" alt="Rabbit">
+    <p><strong>Likes:</strong> Fresh veggies, hopping around, digging.</p>
+    <p><strong>Hates:</strong> Being held too tightly, loud sounds.</p>
+    <p><strong>Environment:</strong> Clean cages, soft bedding, and space to hop.</p>
+    <div class="breeds">
+      <a href="https://www.petmd.com/rabbit/breeds/netherland-dwarf" target="_blank">Netherland Dwarf</a>
+      <a href="https://www.petmd.com/rabbit/breeds/mini-lop" target="_blank">Mini Lop</a>
+      <a href="https://www.petmd.com/rabbit/breeds/holland-lop" target="_blank">Holland Lop</a>
+      <a href="https://www.petmd.com/rabbit/breeds/english-angora" target="_blank">English Angora</a>
+      <a href="https://www.petmd.com/rabbit/breeds/rex" target="_blank">Rex</a>
+      <a href="https://www.petmd.com/rabbit/breeds/lionhead" target="_blank">Lionhead</a>
+      <a href="https://www.petmd.com/rabbit/breeds/californian" target="_blank">Californian</a>
+      <a href="https://www.petmd.com/rabbit/breeds/dutch" target="_blank">Dutch</a>
+    </div>
+  </section>
+
+  <!-- HAMSTER -->
+  <section id="hamster">
+    <h2>Hamster </h2>
+    <img src="data:image/jpeg;base64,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" alt="Hamster">
+    <p><strong>Likes:</strong> Running wheels, seeds, and tunnels.</p>
+    <p><strong>Hates:</strong> Bright lights, sudden noises.</p>
+    <p><strong>Environment:</strong> Small cages with bedding and hiding spots.</p>
+    <div class="breeds">
+      <a href="https://www.petmd.com/small-pet/breeds/syrian-hamster" target="_blank">Syrian Hamster</a>
+      <a href="https://www.petmd.com/small-pet/breeds/roborovski-dwarf" target="_blank">Roborovski Dwarf</a>
+      <a href="https://www.petmd.com/small-pet/breeds/winter-white" target="_blank">Winter White</a>
+      <a href="https://www.petmd.com/small-pet/breeds/campbell-dwarf" target="_blank">Campbell's Dwarf</a>
+      <a href="https://www.petmd.com/small-pet/breeds/chinese-hamster" target="_blank">Chinese Hamster</a>
+      <a href="https://www.petmd.com/small-pet/breeds/teddy-bear-hamster" target="_blank">Teddy Bear Hamster</a>
+      <a href="https://www.petmd.com/small-pet/breeds/long-haired-hamster" target="_blank">Long-Haired Hamster</a>
+      <a href="https://www.petmd.com/small-pet/breeds/black-bear-hamster" target="_blank">Black Bear Hamster</a>
+    </div>
+  </section>
+
+  <!-- GUINEA PIG -->
+  <section id="guinea-pig">
+    <h2>Guinea Pig </h2>
+    <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUXMp_7ARHpNCbPmYMpCPlqvNfEda-D7gwzVyObsT5oBqFUQOit6hskWcrgrj2MrYoP4kW2wDeSTEF3syIrYw2rf_FdzyKefW5ww50OdSA" alt="Guinea Pig">
+    <p><strong>Likes:</strong> Socializing, vegetables, hiding.</p>
+    <p><strong>Hates:</strong> Being alone, loud environments.</p>
+    <p><strong>Environment:</strong> Spacious cages with hay, tunnels, and friends.</p>
+    <div class="breeds">
+      <a href="https://www.petmd.com/small-pet/breeds/american-guinea-pig" target="_blank">American</a>
+      <a href="https://www.petmd.com/small-pet/breeds/abyssinian-guinea-pig" target="_blank">Abyssinian</a>
+      <a href="https://www.petmd.com/small-pet/breeds/peruvian-guinea-pig" target="_blank">Peruvian</a>
+      <a href="https://www.petmd.com/small-pet/breeds/silkie-guinea-pig" target="_blank">Silkie</a>
+      <a href="https://www.petmd.com/small-pet/breeds/texel-guinea-pig" target="_blank">Texel</a>
+      <a href="https://www.petmd.com/small-pet/breeds/teddy-guinea-pig" target="_blank">Teddy</a>
+      <a href="https://www.petmd.com/small-pet/breeds/coronet-guinea-pig" target="_blank">Coronet</a>
+      <a href="https://www.petmd.com/small-pet/breeds/alpaca-guinea-pig" target="_blank">Alpaca</a>
+    </div>
+  </section>
+
+  <footer>
+    Created by Judedennzlopez
+  </footer>
+
+  <script>
+    // Search Function
+    const searchInput = document.getElementById("searchInput");
+    searchInput.addEventListener("keyup", function() {
+      const filter = searchInput.value.toLowerCase();
+      const sections = document.querySelectorAll("section");
+      sections.forEach(sec => {
+        const text = sec.textContent.toLowerCase();
+        sec.style.display = text.includes(filter) ? "" : "none";
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Reptiles</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: #fff6ec;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff8c00;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8em;
+    }
+
+    .search-container {
+      text-align: center;
+      margin: 25px 0;
+    }
+
+    .search-container input {
+      width: 60%;
+      padding: 10px 15px;
+      border: 2px solid #ffb84d;
+      border-radius: 25px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .search-container input:focus {
+      border-color: #ff8c00;
+    }
+
+    .search-container button {
+      padding: 10px 20px;
+      border: none;
+      background-color: #ff8c00;
+      color: white;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-left: 5px;
+      transition: 0.3s;
+    }
+
+    .search-container button:hover {
+      background-color: #e67e00;
+    }
+
+    section {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      width: 85%;
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-4px);
+    }
+
+    img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #ff8c00;
+    }
+
+    ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      list-style: none;
+      padding: 0;
+    }
+
+    li a {
+      display: block;
+      background-color: #ff8c00;
+      color: white;
+      padding: 8px;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    li a:hover {
+      background-color: #e67e00;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #ff8c00;
+      color: white;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1> Pet Reptiles </h1>
+        <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search a reptile (e.g. Turtle, Snake)..." />
+    <button onclick="searchReptile()">Search</button>
+  </div>
+
+  <!-- Turtle -->
+  <section id="turtle">
+    <h2>Turtle </h2>
+    <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXQbvI2OjQiVSyvlr-ElIVQZG5AWdOB1ZR3Gf7I5rQOpyod7F-yIr1OGoHyDfiJo0g-0ixTcJaG52n-sVktVpt7UpPQvxoMkRUiGFLXEq5" alt="Turtle">
+    <p><strong>Likes:</strong> Warmth, water, and gentle environments.</p>
+    <p><strong>Hates:</strong> Sudden movement and cold temperatures.</p>
+    <p><strong>Environment:</strong> Tanks with clean water and basking areas.</p>
+    <ul>
+      <li><a href="https://www.petmd.com/reptile/care/red-eared-slider" target="_blank">Red-Eared Slider</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/painted-turtle" target="_blank">Painted Turtle</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/box-turtle" target="_blank">Box Turtle</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/yellow-bellied-slider" target="_blank">Yellow-Bellied Slider</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/musk-turtle" target="_blank">Musk Turtle</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/map-turtle" target="_blank">Map Turtle</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/cumberland-slider" target="_blank">Cumberland Slider</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/spotted-turtle" target="_blank">Spotted Turtle</a></li>
+    </ul>
+  </section>
+
+  <!-- Lizard -->
+  <section id="lizard">
+    <h2>Lizard </h2>
+    <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSj9gwPj0y0qVCAntuQj9MjnhiPQYYAuKABgPWrnAA7-EnwYPa799WXCh5ktpv_etjsly9hi76XEN_Tr5yNu8CcHbPx3PbeVAVSm2jf9gpK" alt="Lizard">
+    <p><strong>Likes:</strong> Warm, sunny spaces and insects.</p>
+    <p><strong>Hates:</strong> Cold, sudden handling, and loud noise.</p>
+    <p><strong>Environment:</strong> Warm terrariums with rocks and hiding places.</p>
+    <ul>
+      <li><a href="https://www.petmd.com/reptile/care/bearded-dragon" target="_blank">Bearded Dragon</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/blue-tongue-skink" target="_blank">Blue Tongue Skink</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/green-anole" target="_blank">Green Anole</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/monitor-lizard" target="_blank">Monitor Lizard</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/iguana" target="_blank">Iguana</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/african-fat-tailed-gecko" target="_blank">African Fat-Tailed Gecko</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/frilled-lizard" target="_blank">Frilled Lizard</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/collared-lizard" target="_blank">Collared Lizard</a></li>
+    </ul>
+  </section>
+
+  <!-- Snake -->
+  <section id="snake">
+    <h2>Snake </h2>
+    <img src="data:image/jpeg;base64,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" alt="Snake">
+    <p><strong>Likes:</strong> Warmth, quiet, and gentle handling.</p>
+    <p><strong>Hates:</strong> Vibrations and sudden movements.</p>
+    <p><strong>Environment:</strong> Warm terrarium with hiding spots and branches.</p>
+    <ul>
+      <li><a href="https://www.petmd.com/reptile/care/ball-python" target="_blank">Ball Python</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/corn-snake" target="_blank">Corn Snake</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/king-snake" target="_blank">King Snake</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/milk-snake" target="_blank">Milk Snake</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/rosy-boa" target="_blank">Rosy Boa</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/rainbow-boa" target="_blank">Rainbow Boa</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/garter-snake" target="_blank">Garter Snake</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/green-tree-python" target="_blank">Green Tree Python</a></li>
+    </ul>
+  </section>
+
+  <!-- Chameleon -->
+  <section id="chameleon">
+    <h2>Chameleon </h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz8hZElk4uoIm3W4H0qn8quZL6d_tvpp6Ypi12tNWis5B4gt67A3BOS01mFcaMCwurRghLrlMK4JxLOxxXj_hMJjjePxo8t9xEk8ovxlCR4A" alt="Chameleon">
+    <p><strong>Likes:</strong> Warm, humid environments and insects.</p>
+    <p><strong>Hates:</strong> Stress and too much handling.</p>
+    <p><strong>Environment:</strong> Vertical terrariums with plants and branches.</p>
+    <ul>
+      <li><a href="https://www.petmd.com/reptile/care/veiled-chameleon" target="_blank">Veiled Chameleon</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/panther-chameleon" target="_blank">Panther Chameleon</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/jacksons-chameleon" target="_blank">Jackson’s Chameleon</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/fischer-chameleon" target="_blank">Fischer’s Chameleon</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/senegal-chameleon" target="_blank">Senegal Chameleon</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/mellers-chameleon" target="_blank">Meller’s Chameleon</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/flap-necked-chameleon" target="_blank">Flap-Necked Chameleon</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/pygmy-chameleon" target="_blank">Pygmy Chameleon</a></li>
+    </ul>
+  </section>
+
+  <!-- Gecko -->
+  <section id="gecko">
+    <h2>Gecko </h2>
+    <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScR8DnOEE3Dn5j5HzktTcEFsTSICh0Y9lxkitX7XGqaBjr4T1oHe5lZUiroPbN9IxuTHJNGXZfHXBJm2ZnkJfclGtF2drRjQXak_-Jvf7Z" alt="Gecko">
+    <p><strong>Likes:</strong> Insects, warm temperatures, and calm surroundings.</p>
+    <p><strong>Hates:</strong> Cold and overhandling.</p>
+    <p><strong>Environment:</strong> Warm terrariums with branches and safe hiding spots.</p>
+    <ul>
+      <li><a href="https://www.petmd.com/reptile/care/leopard-gecko" target="_blank">Leopard Gecko</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/crested-gecko" target="_blank">Crested Gecko</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/tokay-gecko" target="_blank">Tokay Gecko</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/day-gecko" target="_blank">Day Gecko</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/house-gecko" target="_blank">House Gecko</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/mourning-gecko" target="_blank">Mourning Gecko</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/african-fat-tailed-gecko" target="_blank">African Fat-Tailed Gecko</a></li>
+      <li><a href="https://www.petmd.com/reptile/care/gargoyle-gecko" target="_blank">Gargoyle Gecko</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    Created by Judedennzlopez © 2025
+  </footer>
+
+  <script>
+    function searchReptile() {
+      const input = document.getElementById('searchInput').value.toLowerCase().trim();
+      const sections = document.querySelectorAll('section');
+      let found = false;
+
+      sections.forEach(sec => {
+        if (sec.id.includes(input)) {
+          location.hash = sec.id;
+          found = true;
+        }
+      });
+
+      if (!found && input !== "") {
+        alert("No reptile found! Try searching 'Turtle', 'Lizard', 'Snake', 'Chameleon', or 'Gecko'.");
+      }
+    }
+  </script>
+
+</body>
+</html>
